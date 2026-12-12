@@ -1,0 +1,10 @@
+                    precision    recall  f1-score   support
+
+    Account Access      0.994     0.999     0.997      1014
+Billing & Payments      0.996     0.996     0.996      1412
+General & Feedback      1.000     0.999     0.999       983
+ Orders & Delivery      1.000     0.997     0.998      1308
+
+          accuracy                          0.997      4717
+         macro avg      0.997     0.998     0.998      4717
+      weighted avg      0.997     0.997     0.997      4717

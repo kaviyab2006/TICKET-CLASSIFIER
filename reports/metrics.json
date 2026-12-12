@@ -1,0 +1,14 @@
+{
+  "rows_after_dedup": 23581,
+  "train": 18864,
+  "test": 4717,
+  "cv_macro_f1": {
+    "Logistic Regression": 0.997997243940486,
+    "Naive Bayes": 0.9971856443731701
+  },
+  "chosen": "Logistic Regression",
+  "test_accuracy": 0.9974560101759593,
+  "test_macro_f1": 0.9975668053467404,
+  "challenge_accuracy": 0.875,
+  "challenge_macro_f1": 0.8698717948717949
+}

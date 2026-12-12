@@ -1,0 +1,25 @@
+text,category
+"I was charged twice for the same purchase this month",Billing & Payments
+"My card keeps getting declined at checkout",Billing & Payments
+"Send me a copy of last month's bill for my accountant",Billing & Payments
+"I returned the blender two weeks ago and still no money back",Billing & Payments
+"Is there a penalty if I end my contract early?",Billing & Payments
+"The amount on my statement is higher than what I was quoted",Billing & Payments
+"I can't log in, it says my password is wrong",Account Access
+"Locked out after too many attempts, please help",Account Access
+"How do I permanently close my profile?",Account Access
+"The reset link never arrives in my inbox",Account Access
+"I want to open a new account for my business",Account Access
+"Someone else changed the email on my login",Account Access
+"My package says delivered but nothing is at my door",Orders & Delivery
+"Can I change the address? I moved yesterday",Orders & Delivery
+"Where is my parcel, it was due Monday",Orders & Delivery
+"I ordered the wrong size, can you swap it before it ships",Orders & Delivery
+"Do you ship to Singapore and how long does it take",Orders & Delivery
+"Please add one more item to the order I just placed",Orders & Delivery
+"Your support agent was rude and I want to complain",General & Feedback
+"Can I speak to a real person please",General & Feedback
+"Loved the service, where can I leave a review?",General & Feedback
+"What are your customer care hours?",General & Feedback
+"Stop sending me your weekly newsletter",General & Feedback
+"I have a suggestion to improve your website",General & Feedback
